@@ -37,22 +37,22 @@ Total: **57,586** lines of code across **153** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,145 · **Forks**: 121 · **Open issues**: 264 · **Contributors**: 42
+- **Stars**: 4,146 · **Forks**: 121 · **Open issues**: 264 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 1022 · **Open PRs**: 22 · **Closed issues**: 194 · **Open issues**: 70 · **Commits**: 2064
+- **Releases**: 27 · **Merged PRs**: 1022 · **Open PRs**: 24 · **Closed issues**: 194 · **Open issues**: 70 · **Commits**: 2064
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 6 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-02 | 0 | 9 | 2 | 0 | 0 | 13 |
-| 90d | 2026-09-02 | 0 | 10 | 2 | 0 | 0 | 14 |
-| last180d | 2026-06-04 | 0 | 17 | 7 | 0 | 2 | 25 |
-| 360d | 2025-12-06 | 2 | 50 | 11 | 4 | 3 | 77 |
-| last720d | 2024-12-11 | 2 | 141 | 12 | 11 | 10 | 194 |
+| 30d | 2026-11-02 | 0 | 6 | 3 | 0 | 0 | 10 |
+| last60d | 2026-10-03 | 0 | 9 | 4 | 0 | 0 | 13 |
+| 90d | 2026-09-03 | 0 | 10 | 4 | 0 | 0 | 14 |
+| last180d | 2026-06-05 | 0 | 17 | 9 | 0 | 2 | 25 |
+| 360d | 2025-12-07 | 2 | 49 | 13 | 4 | 3 | 77 |
+| last720d | 2024-12-12 | 2 | 141 | 14 | 11 | 10 | 194 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for git-branchless lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:31:20Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:51:24Z._
