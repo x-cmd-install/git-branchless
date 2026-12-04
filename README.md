@@ -24,6 +24,16 @@ Total: **57,586** lines of code across **153** files in the top 5 languages.
 | Nix | 99 | 11 | 12 | 1 |
 | Tcl | 30 | 0 | 5 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.4 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (2/10) — Found 4/16 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/arxanas/git-branchless>
@@ -47,12 +57,12 @@ Total: **57,586** lines of code across **153** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 6 | 3 | 0 | 0 | 10 |
-| last60d | 2026-10-03 | 0 | 9 | 4 | 0 | 0 | 13 |
-| 90d | 2026-09-03 | 0 | 10 | 4 | 0 | 0 | 14 |
-| last180d | 2026-06-05 | 0 | 17 | 9 | 0 | 2 | 25 |
-| 360d | 2025-12-07 | 2 | 49 | 13 | 4 | 3 | 77 |
-| last720d | 2024-12-12 | 2 | 141 | 14 | 11 | 10 | 194 |
+| 30d | 2026-11-04 | 0 | 6 | 3 | 0 | 0 | 10 |
+| last60d | 2026-10-05 | 0 | 9 | 4 | 0 | 0 | 13 |
+| 90d | 2026-09-05 | 0 | 10 | 4 | 0 | 0 | 14 |
+| last180d | 2026-06-07 | 0 | 17 | 9 | 0 | 2 | 25 |
+| 360d | 2025-12-09 | 2 | 49 | 13 | 4 | 3 | 77 |
+| last720d | 2024-12-14 | 2 | 141 | 14 | 11 | 10 | 194 |
 
 ## Release assets
 
@@ -72,4 +82,4 @@ Install metadata for git-branchless lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:51:24Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:11:34Z._
