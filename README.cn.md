@@ -24,6 +24,16 @@ x install git-branchless
 | Nix | 99 | 11 | 12 | 1 |
 | Tcl | 30 | 0 | 5 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.4 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (2/10) — Found 4/16 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/arxanas/git-branchless>
@@ -47,12 +57,12 @@ x install git-branchless
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 6 | 3 | 0 | 0 | 10 |
-| last60d | 2026-10-06 | 0 | 9 | 4 | 0 | 0 | 13 |
-| 90d | 2026-09-06 | 0 | 10 | 4 | 0 | 0 | 14 |
-| last180d | 2026-06-08 | 0 | 17 | 9 | 0 | 2 | 25 |
-| 360d | 2025-12-10 | 2 | 49 | 13 | 4 | 3 | 77 |
-| last720d | 2024-12-15 | 2 | 141 | 14 | 11 | 10 | 194 |
+| 30d | 2026-11-06 | 0 | 6 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 9 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 10 | 4 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 17 | 9 | 0 | 2 | 0 |
+| 360d | 2025-12-11 | 2 | 49 | 13 | 4 | 3 | 0 |
+| last720d | 2024-12-16 | 2 | 136 | 14 | 11 | 10 | 194 |
 
 ## Release 资产
 
@@ -72,4 +82,4 @@ git-branchless 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:58:09Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:29:52Z._
