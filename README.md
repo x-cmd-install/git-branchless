@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 6 | 5 | 0 | 0 | 10 |
-| last60d | 2026-10-12 | 0 | 9 | 6 | 0 | 0 | 13 |
-| 90d | 2026-09-12 | 0 | 10 | 6 | 0 | 0 | 14 |
-| last180d | 2026-06-14 | 0 | 17 | 9 | 0 | 0 | 25 |
-| 360d | 2025-12-16 | 2 | 49 | 15 | 4 | 3 | 77 |
-| last720d | 2024-12-21 | 2 | 136 | 16 | 11 | 10 | 189 |
+| 30d | 2026-11-12 | 0 | 6 | 5 | 0 | 0 | 10 |
+| last60d | 2026-10-13 | 0 | 9 | 6 | 0 | 0 | 13 |
+| 90d | 2026-09-13 | 0 | 10 | 6 | 0 | 0 | 14 |
+| last180d | 2026-06-15 | 0 | 17 | 9 | 0 | 0 | 25 |
+| 360d | 2025-12-17 | 2 | 49 | 15 | 4 | 3 | 77 |
+| last720d | 2024-12-22 | 2 | 136 | 16 | 11 | 10 | 189 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for git-branchless lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:01:36Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:23:44Z._
