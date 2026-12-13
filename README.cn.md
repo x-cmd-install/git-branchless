@@ -57,12 +57,12 @@ x install git-branchless
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 6 | 5 | 0 | 0 | 10 |
-| last60d | 2026-10-13 | 0 | 9 | 6 | 0 | 0 | 13 |
-| 90d | 2026-09-13 | 0 | 10 | 6 | 0 | 0 | 14 |
-| last180d | 2026-06-15 | 0 | 17 | 9 | 0 | 0 | 25 |
-| 360d | 2025-12-17 | 2 | 49 | 15 | 4 | 3 | 77 |
-| last720d | 2024-12-22 | 2 | 136 | 16 | 11 | 10 | 189 |
+| 30d | 2026-11-13 | 0 | 6 | 5 | 0 | 0 | 8 |
+| last60d | 2026-10-14 | 0 | 9 | 6 | 0 | 0 | 12 |
+| 90d | 2026-09-14 | 0 | 10 | 6 | 0 | 0 | 14 |
+| last180d | 2026-06-16 | 0 | 17 | 9 | 0 | 0 | 24 |
+| 360d | 2025-12-18 | 2 | 49 | 15 | 4 | 3 | 77 |
+| last720d | 2024-12-23 | 2 | 131 | 16 | 11 | 10 | 189 |
 
 ## Release 资产
 
@@ -73,6 +73,17 @@ x install git-branchless
 | [git-branchless-v0.11.1-x86_64-pc-windows-msvc.zip](https://github.com/arxanas/git-branchless/releases/download/v0.11.1/git-branchless-v0.11.1-x86_64-pc-windows-msvc.zip) | 6.2 MiB | `native/win/x64` |
 | [git-branchless-v0.11.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/arxanas/git-branchless/releases/download/v0.11.1/git-branchless-v0.11.1-x86_64-unknown-linux-musl.tar.gz) | 8.7 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/git-branchless) 上共有 **40** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**25** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.11.1` | ✅ latest |
+| Homebrew | `0.11.1` | ✅ latest |
+| Nix unstable | `0.11.1` | ✅ latest |
+| Alpine edge | `0.10.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 git-branchless 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `git-branchless` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -82,4 +93,4 @@ git-branchless 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T15:23:45Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:50:07Z._
