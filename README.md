@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 1022 · **Open PRs**: 27 · **Closed issues**: 194 · **Open issues**: 70 · **Commits**: 2064
+- **Releases**: 27 · **Merged PRs**: 1022 · **Open PRs**: 29 · **Closed issues**: 194 · **Open issues**: 70 · **Commits**: 2064
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 6 | 6 | 0 | 0 | 8 |
-| last60d | 2026-10-16 | 0 | 9 | 7 | 0 | 0 | 12 |
-| 90d | 2026-09-16 | 0 | 10 | 7 | 0 | 0 | 14 |
-| last180d | 2026-06-18 | 0 | 17 | 10 | 0 | 0 | 24 |
-| 360d | 2025-12-20 | 2 | 49 | 16 | 4 | 3 | 77 |
-| last720d | 2024-12-25 | 2 | 131 | 17 | 11 | 10 | 189 |
+| 30d | 2026-11-16 | 0 | 5 | 8 | 0 | 0 | 8 |
+| last60d | 2026-10-17 | 0 | 9 | 9 | 0 | 0 | 12 |
+| 90d | 2026-09-17 | 0 | 10 | 9 | 0 | 0 | 14 |
+| last180d | 2026-06-19 | 0 | 17 | 12 | 0 | 0 | 24 |
+| 360d | 2025-12-21 | 2 | 49 | 18 | 4 | 3 | 77 |
+| last720d | 2024-12-26 | 2 | 131 | 19 | 11 | 10 | 184 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for git-branchless lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:56:03Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:03:17Z._
