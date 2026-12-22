@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,153 · **Forks**: 126 · **Open issues**: 265 · **Contributors**: 42
+- **Stars**: 4,154 · **Forks**: 127 · **Open issues**: 265 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 1022 · **Open PRs**: 30 · **Closed issues**: 194 · **Open issues**: 71 · **Commits**: 2064
+- **Releases**: 27 · **Merged PRs**: 1022 · **Open PRs**: 31 · **Closed issues**: 194 · **Open issues**: 71 · **Commits**: 2064
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 3 | 9 | 0 | 1 | 8 |
-| last60d | 2026-10-22 | 0 | 7 | 9 | 0 | 1 | 10 |
-| 90d | 2026-09-22 | 0 | 10 | 10 | 0 | 1 | 14 |
-| last180d | 2026-06-24 | 0 | 16 | 12 | 0 | 1 | 23 |
-| 360d | 2025-12-26 | 2 | 49 | 19 | 4 | 4 | 77 |
-| last720d | 2024-12-31 | 2 | 127 | 20 | 11 | 11 | 184 |
+| 30d | 2026-11-22 | 0 | 3 | 10 | 0 | 1 | 8 |
+| last60d | 2026-10-23 | 0 | 6 | 10 | 0 | 1 | 10 |
+| 90d | 2026-09-23 | 0 | 10 | 11 | 0 | 1 | 14 |
+| last180d | 2026-06-25 | 0 | 16 | 13 | 0 | 1 | 23 |
+| 360d | 2025-12-27 | 2 | 49 | 20 | 4 | 4 | 77 |
+| last720d | 2025-01-01 | 2 | 127 | 21 | 11 | 11 | 180 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for git-branchless lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:08:09Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:05:10Z._
