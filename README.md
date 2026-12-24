@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,154 · **Forks**: 127 · **Open issues**: 265 · **Contributors**: 42
+- **Stars**: 4,155 · **Forks**: 127 · **Open issues**: 265 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 3 | 10 | 0 | 1 | 8 |
-| last60d | 2026-10-24 | 0 | 6 | 10 | 0 | 1 | 10 |
-| 90d | 2026-09-24 | 0 | 10 | 11 | 0 | 1 | 14 |
-| last180d | 2026-06-26 | 0 | 15 | 13 | 0 | 1 | 23 |
-| 360d | 2025-12-28 | 2 | 49 | 20 | 4 | 4 | 77 |
-| last720d | 2025-01-02 | 2 | 127 | 21 | 11 | 11 | 180 |
+| 30d | 2026-11-24 | 0 | 3 | 10 | 0 | 1 | 8 |
+| last60d | 2026-10-25 | 0 | 6 | 10 | 0 | 1 | 10 |
+| 90d | 2026-09-25 | 0 | 10 | 11 | 0 | 1 | 14 |
+| last180d | 2026-06-27 | 0 | 15 | 13 | 0 | 1 | 23 |
+| 360d | 2025-12-29 | 2 | 49 | 20 | 4 | 4 | 77 |
+| last720d | 2025-01-03 | 2 | 127 | 21 | 11 | 11 | 180 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for git-branchless lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:30:57Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:40:16Z._
