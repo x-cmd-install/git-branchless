@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: git-branchless
+  visiblename: git-branchless
+  version: 0.11.1
+  origversion: null
+  status: newest
+  summary: High-velocity, monorepo-scale workflow for Git
 - repo: alpine_3_18
   subrepo: community
   srcname: git-branchless
@@ -50,6 +57,18 @@
     - jakub@jirutka.cz
   licenses:
     - MIT OR Apache-2.0
+- repo: freebsd
+  srcname: devel/git-branchless
+  binname: git-branchless
+  visiblename: devel/git-branchless
+  version: 0.11.1
+  origversion: 0.11.1_5
+  status: newest
+  summary: High-velocity, monorepo-scale workflow for Git
+  maintainers:
+    - yuri@freebsd.org
+  categories:
+    - devel
 - repo: alpine_3_21
   subrepo: community
   srcname: git-branchless
@@ -154,6 +173,13 @@
     - jakub@jirutka.cz
   licenses:
     - MIT OR Apache-2.0
+- repo: homebrew
+  srcname: git-branchless
+  visiblename: git-branchless
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: High-velocity, monorepo-scale workflow for Git
 - repo: alpine_3_25
   subrepo: community
   srcname: git-branchless
@@ -273,32 +299,6 @@
   origversion: null
   status: outdated
   summary: git-branchless - High-velocity, monorepo-scale workflow for Git.
-- repo: freebsd
-  srcname: devel/git-branchless
-  binname: git-branchless
-  visiblename: devel/git-branchless
-  version: 0.11.1
-  origversion: 0.11.1_4
-  status: newest
-  summary: High-velocity, monorepo-scale workflow for Git
-  maintainers:
-    - yuri@freebsd.org
-  categories:
-    - devel
-- repo: homebrew
-  srcname: git-branchless
-  visiblename: git-branchless
-  version: 0.11.1
-  origversion: null
-  status: newest
-  summary: High-velocity, monorepo-scale workflow for Git
-- repo: homebrew
-  srcname: git-branchless
-  visiblename: git-branchless
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: High-velocity, monorepo-scale workflow for Git
 - repo: macports
   srcname: devel/git-branchless
   binname: git-branchless
