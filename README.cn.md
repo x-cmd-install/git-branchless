@@ -47,22 +47,22 @@ x install git-branchless
 
 ## 流行度
 
-- **Star**: 4,156 · **Fork**: 127 · **开放 issue**: 265 · **贡献者**: 42
+- **Star**: 4,156 · **Fork**: 128 · **开放 issue**: 265 · **贡献者**: 42
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 1022 · **开放 PR**: 31 · **已关闭 issue**: 194 · **开放 issue**: 71 · **提交数**: 2064
+- **发布数**: 27 · **已合并 PR**: 1022 · **开放 PR**: 32 · **已关闭 issue**: 194 · **开放 issue**: 71 · **提交数**: 2064
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 1 | 10 | 0 | 1 | 0 |
-| last60d | 2026-10-28 | 0 | 6 | 10 | 0 | 1 | 10 |
-| 90d | 2026-09-28 | 0 | 10 | 11 | 0 | 1 | 13 |
-| last180d | 2026-06-30 | 0 | 15 | 13 | 0 | 1 | 21 |
-| 360d | 2026-01-01 | 2 | 49 | 20 | 4 | 4 | 77 |
-| last720d | 2025-01-06 | 2 | 121 | 21 | 11 | 11 | 180 |
+| 30d | 2026-11-28 | 0 | 0 | 10 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 6 | 11 | 0 | 1 | 10 |
+| 90d | 2026-09-29 | 0 | 10 | 12 | 0 | 1 | 13 |
+| last180d | 2026-07-01 | 0 | 13 | 14 | 0 | 1 | 21 |
+| 360d | 2026-01-02 | 2 | 49 | 21 | 4 | 4 | 77 |
+| last720d | 2025-01-07 | 2 | 121 | 22 | 11 | 11 | 175 |
 
 ## Release 资产
 
@@ -73,17 +73,6 @@ x install git-branchless
 | [git-branchless-v0.11.1-x86_64-pc-windows-msvc.zip](https://github.com/arxanas/git-branchless/releases/download/v0.11.1/git-branchless-v0.11.1-x86_64-pc-windows-msvc.zip) | 6.2 MiB | `native/win/x64` |
 | [git-branchless-v0.11.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/arxanas/git-branchless/releases/download/v0.11.1/git-branchless-v0.11.1-x86_64-unknown-linux-musl.tar.gz) | 8.7 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/git-branchless) 上共有 **40** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**25** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.11.1` | ✅ latest |
-| Homebrew | `0.11.1` | ✅ latest |
-| Nix unstable | `0.11.1` | ✅ latest |
-| Alpine edge | `0.10.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 git-branchless 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `git-branchless` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -93,4 +82,4 @@ git-branchless 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/in
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:21:51Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:16:41Z._
